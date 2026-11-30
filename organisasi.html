@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Organisasi SMK Swasta Brantas Karangkates.">
+  <title>Organisasi | SMK Brantas Karangkates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <style>
+    body {
+      background-color: #e2eaf0;
+    }
+
+    .org-section {
+      padding: 20px;
+    }
+
+    .org-intro {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      margin: 10px auto 30px;
+      max-width: 1120px;
+      background: #071426;
+      color: #fff;
+      padding: 14px 18px;
+    }
+
+    .org-intro h1 {
+      font-family: Poppins, Arial, sans-serif;
+      font-size: clamp(27px, 4vw, 44px);
+      line-height: 1.2;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .org-intro h1 span {
+      color: #d69a35;
+    }
+
+    .org-intro p {
+      max-width: 350px;
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
+      color: #e2eaf0;
+    }
+
+    .org-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .org-card {
+      min-width: 0;
+      background-color: #19415f;
+      color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .org-card img {
+      display: block;
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+    }
+
+    .org-card-content {
+      padding: 20px 22px 24px;
+    }
+
+    .org-category {
+      color: #d69a35;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .org-card h2 {
+      font-family: Poppins, Arial, sans-serif;
+      font-size: 20px;
+      line-height: 1.3;
+      margin: 0 0 8px;
+      color: #fff;
+    }
+
+    .org-card p {
+      font-size: 12px;
+      line-height: 1.7;
+      color: #e2eaf0;
+      margin: 0;
+    }
+
+    @media (max-width: 900px) {
+      .org-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .org-section {
+        padding: 14px;
+      }
+
+      .org-intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+
+      .org-intro p {
+        max-width: none;
+      }
+
+      .org-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .org-card img {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img src="img/LOGO SMK BRANTAS.jpeg" alt="Logo SMK Brantas Karangkates"
+          style="width:38px;height:38px;object-fit:contain;"></span><span>SMK
+          BRANTAS<small>KARANGKATES</small></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil Sekolah</a>
+        <a href="jurusan.html">Jurusan </a>
+        <a href="fasilitas.html">Fasilitas Sekolah</a>
+        <a href="organisasi.html">Organisasi</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="org-section">
+      <div class="org-intro">
+        <h1>Lebih dari sekadar<br><span>belajar di kelas.</span></h1>
+        <p>Kegiatan sekolah menjadi ruang untuk melatih kerja sama, kepemimpinan, kreativitas, dan rasa tanggung jawab.
+        </p>
+      </div>
+
+      <div class="org-grid">
+        <article class="org-card">
+          <img src="img/OSIS.jpeg" alt="Kegiatan OSIS">
+          <div class="org-card-content">
+            <div class="org-category">ORGANISASI</div>
+            <h2>OSIS</h2>
+            <p>Organisasi resmi di lingkungan sekolah yang menjadi wadah bagi siswa untuk mengembangkan kemampuan
+              kepemimpinan, tanggung jawab, kedisiplinan, serta kerja sama. Melalui OSIS, siswa dapat berpartisipasi
+              dalam merencanakan dan melaksanakan berbagai kegiatan sekolah.</p>
+          </div>
+        </article>
+
+        <article class="org-card">
+          <img src="img/DAGM.jpeg" alt="Kegiatan Dewan Ambalan">
+          <div class="org-card-content">
+            <div class="org-category">ORGANISASI</div>
+            <h2>Dewan Ambalan</h2>
+            <p>Organisasi kepemimpinan dalam Gerakan Pramuka di tingkat penegak yang bertugas mengelola dan
+              mengembangkan kegiatan kepramukaan di sekolah. Organisasi ini melatih kemandirian, kedisiplinan, tanggung
+              jawab, kepemimpinan, serta kemampuan bekerja sama.</p>
+          </div>
+        </article>
+
+        <article class="org-card">
+          <img src="img/paskibraka.jpeg" alt="Kegiatan Paskibra">
+          <div class="org-card-content">
+            <div class="org-category">ORGANISASI</div>
+            <h2>Paskibra</h2>
+            <p>Organisasi yang berfokus pada pelatihan baris-berbaris, tata upacara, dan pengibaran bendera. Kegiatan
+              ini bertujuan membentuk karakter siswa yang disiplin, bertanggung jawab, memiliki jiwa nasionalisme, serta
+              mampu bekerja sama dalam tim.</p>
+          </div>
+        </article>
+
+        <article class="org-card">
+          <img src="img/pmr.jpeg" alt="Kegiatan Palang Merah Remaja">
+          <div class="org-card-content">
+            <div class="org-category">ORGANISASI</div>
+            <h2>Palang Merah Remaja</h2>
+            <p>Organisasi yang bergerak di bidang kemanusiaan dan kesehatan di lingkungan sekolah. PMR menjadi wadah
+              bagi siswa untuk belajar pertolongan pertama, menjaga kesehatan, meningkatkan kepedulian terhadap sesama,
+              serta menumbuhkan sikap disiplin, tanggung jawab, dan jiwa sukarela. Melalui berbagai kegiatan, anggota
+              PMR dilatih untuk menjadi pribadi yang sigap, peduli, dan siap membantu orang lain.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

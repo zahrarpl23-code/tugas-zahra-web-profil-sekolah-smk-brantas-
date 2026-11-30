@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website profil SMK Swasta Brantas Karangkates, Kabupaten Malang.">
+  <title>Kontak | SMK Brantas Karangkates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img src="img/LOGO SMK BRANTAS.jpeg" alt="Logo SMK Brantas Karangkates"
+          style="width:38px;height:38px;object-fit:contain;"></span><span>SMK
+          BRANTAS<small>KARANGKATES</small></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil Sekolah</a>
+        <a href="jurusan.html">Jurusan </a>
+        <a href="fasilitas.html">Fasilitas Sekolah</a>
+        <a href="organisasi.html">Organisasi</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container"><span class="eyebrow">HUBUNGI KAMI</span>
+        <h1>Kontak Sekolah</h1>
+        <p>Ada pertanyaan atau ingin mengetahui lebih banyak tentang SMK Swasta Brantas Karangkates? Jangan ragu untuk
+          menghubungi kami. Kami dengan senang hati siap membantu dan memberikan informasi yang kamu butuhkan. Mari
+          jalin komunikasi bersama kami!</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container split contact-layout">
+        <div>
+          <h2>Informasi Kontak</h2>
+          <div class="info-box">
+            <h3>SMK Swasta Brantas Karangkates</h3>
+            <p>Jl. Lolaras No. 14, Desa Karangkates, Kecamatan Sumberpucung, Kabupaten Malang, Jawa Timur 65165,
+              Indonesia.</p>
+            <p>Email: smk.brantasmalang@gmail.com</p>
+            <p>Telepon: (0341) 385876 </p>
+          </div>
+        </div>
+        <div class="info-box">
+          <h2>Kirim Pesan</h2>
+          <form class="contact-form" id="contact-form">
+            <label>Nama lengkap<input type="text" name="nama" required placeholder="Nama kamu"></label>
+            <label>Email<input type="email" name="email" required placeholder="nama@email.com"></label>
+            <label>Pesan<textarea name="pesan" id="pesan" maxlength="300" required placeholder="Tulis pesan..."
+                rows="5"></textarea><small id="char-count">0/300 karakter</small></label>
+            <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div><strong>SMK Swasta Brantas Karangkates</strong>
+        <p>Karangkates, Kabupaten Malang, Jawa Timur</p>
+      </div>
+      <p>Website Profil Sekolah</p>
+      <p>© <span id="year">2026</span> SMK Brantas Karangkates</p>
+    </div>
+  </footer>
+</body>
+
+</html>
