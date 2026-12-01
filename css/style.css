@@ -452,3 +452,27 @@ a {
         display: grid
     }
 }
+/* Memperbesar foto gedung sekolah */
+.hero-card img {
+    display: block;
+    width: 100% !important;
+    height: 320px !important;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+/* Tampilan tablet */
+@media (max-width: 760px) {
+    .hero-card img {
+        height: 260px !important;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 540px) {
+    .hero-card img {
+        height: 220px !important;
+    }
+}
